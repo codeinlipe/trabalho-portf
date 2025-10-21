@@ -1,0 +1,196 @@
+ <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/styles/style.css">
+    <link rel="stylesheet" href="src/javascript/script.js"> 
+    <title>Portfólio</title>
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <i id="nav_logo">DEV</i> 
+
+            <ul id="nav_list">
+                <li class="nav-item active">
+                    <a href="#home">TH</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu">Portfólio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testemonials">Sobre mim</a>
+                </li>
+            </ul>
+
+            <button class="btn-default">
+                Fale comigo
+            </button>
+
+            <button id="mobile_btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+
+        <div id="mobile_menu">
+            <ul id="mobile_nav_list">
+                <li class="nav-item">
+                    <a href="#home">TH</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu">Portfólio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testemonials">Sobre mim</a>
+                </li>
+            </ul>
+            <button class="btn-default">
+                Peça aqui
+            </button>
+        </div>
+
+        <script src="src/javascript/script.js"></script>
+    </header>
+
+    <main id="content">
+        <section id="home">
+            <div class="shape"></div>
+            <div id="cta">
+                <h1 class="title">
+                    Thiago <span>Felipe</span>
+                </h1>
+
+                <p class="description">Desenvolvedor e estudante de Engenharia de Software e Cibersegurança</p>
+
+                <div id="cta_buttons">
+                    <a href="#" class="btn-default">GitHub</a>
+
+                    <a href="tel:+40028922" id="phone_button">
+                        <button class="btn-default">
+                            <i class="fa-solid fa-phone">
+                                
+                            </i>
+                        </button>
+                        4002-8922
+                    </a>
+                </div>
+                <div class="social-media-buttons">
+                    <a href="">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                </div>
+            </div>
+            <div id="banner">
+                <img src="src/images/imagem-principal.png" alt="imagem principal">
+            </div>
+        </section>
+        <section id="menu">
+            <h2 class="section-title">Portfólio</h2>
+            <h3 class="section-subtitle">Meus projetos</h3>
+
+            <div id="dishes">
+                <div class="dish">
+                    <img src="src/images/trabalho-1.PNG"  class="dish-image" alt="trabalho-1">
+
+                    <h3 class="dish-title">
+                        Portfólio
+                    </h3>
+
+                    <span class="dish-descreption">
+                        Um dos trabalhos que fiz é este portfólio. Ele foi feito utilizando CSS, HTML e javascript
+                    </span>
+                </div>
+                
+                <div class="dish">
+                    <img src="src/images/trabalho-2.PNG"  class="dish-image" alt="trabalho-2">
+
+                    <h3 class="dish-title">
+                        Projeto Android
+                    </h3>
+
+                    <span class="dish-descreption">
+                        O primeiro projeto que fiz com apenas HTML e CSS
+                    </span>
+                </div>
+                
+                <div class="dish">
+                    <img src="src/images/trabalho-3.jpg"  class="dish-image" alt="prato1">
+
+                    <h3 class="dish-title">
+                        Gerenciamento de Livros
+                    </h3>
+
+                    <span class="dish-descreption">
+                       
+                         Criei um sistema de gerenciamento de livros em MYSQL. É possível: <br>
+
+                        - Consultar livros e cadastrar livros<br>
+- Consultar por ID, autor ou listar todos<br>
+- Remover livros
+                    </span>
+                </div>
+                
+                
+            </div>
+        </section>
+        
+        <section id="testemonials">
+         <div id="testemonials_content">
+            <h2 class="section-subtitle">
+                Sobre Mim
+            </h2>
+
+            <div id="feedbacks">
+                <div class="feedback">
+                    <img src="src/images/avatar.png" class="feedback-avatar" alt="avatar">
+
+                    <div class="feedback-content">
+                        <p>
+                            Olá, meu nome é Thiago Felipe, tenho 19 anos e sou um profissional com uma trajetória diversificada. Meu interesse por tecnologia começou ainda na infância, por meio de jogos. <br> Aos 16 anos, iniciei meus estudos em HTML e CSS, o que despertou ainda mais minha paixão pela área de desenvolvimento.
+                            <br>
+                            Atualmente, curso Engenharia de Software e Cibersegurança, o que tem ampliado minha visão sobre o ciclo completo de criação e proteção de sistemas. <br> Busco constantemente aprender novas linguagens, frameworks e boas práticas, além de aplicar o que estudo em projetos práticos e desenvolvimento pessoal.
+
+                            Tenho interesse em atuar no desenvolvimento de software, segurança da informação e inovação tecnológica, sempre com foco em criar soluções que sejam eficientes, seguras e acessíveis.
+                        </p>
+                    </div>
+                
+            </div>
+        
+         </div>
+        </section>
+    </main>
+
+    <footer>
+        <img src="src/images/svg.image.svg" alt="svg">
+
+        <div id="footer_itens">
+            <span id="copyright">
+                &copy 2025 Thiago Felipe
+            </span>
+
+            <div class="social-media-buttons">
+                <a href="">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <a href="">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
